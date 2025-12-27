@@ -1,0 +1,23 @@
+[
+  {
+    "id": "shil-ya-twil-alaamar-shil",
+    "title_ar": "شيل يا طويل العمر شيل",
+    "title_en": "Carry On, Long-Lived One",
+    "status": "daily",
+    "description_ar": "رواية ساخرة سوداء، تمشي على حدّ المزاح والوجع، حيث يصبح الحمل عادة، ويصير الصبر امتحانًا بلا نهاية."
+  },
+  {
+    "id": "ila-al-tazia",
+    "title_ar": "إلى التازية",
+    "title_en": "To Al-Taziya",
+    "status": "complete",
+    "description_ar": "رحلة داخل الذاكرة والمدينة والندم، رواية طريق قصيرة المسافة، طويلة الأثر، تمشي بك نحو ما حاولت نسيانه."
+  },
+  {
+    "id": "al-kitab-al-aswad",
+    "title_ar": "الكتاب الأسود",
+    "title_en": "The Black Book",
+    "status": "daily",
+    "description_ar": "رواية وجودية مظلمة، تُكتب على مهل، حيث يتحوّل الاعتراف إلى سرد، والسرد إلى مواجهة لا مفرّ منها."
+  }
+]

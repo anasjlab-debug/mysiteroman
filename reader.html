@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>القارئ — أنس أجلاب ∞</title>
+    <link rel="stylesheet" href="../assets/css/theme.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true">∞</div>
+            <div class="brand-text">
+                <div class="brand-name" id="reader-novel-title">القارئ</div>
+                <div class="brand-sub" id="reader-chapter-title">الفصل …</div>
+            </div>
+        </div>
+
+        <div class="topbar-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="تبديل الخلفية">☾</button>
+            <a class="icon-btn" id="back-to-novel" href="#" title="العودة للرواية">↩</a>
+            <a class="icon-btn" href="../index.html" title="الرئيسية">⌂</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="section">
+            <div class="reader-actions">
+                <button class="btn btn-ghost" id="prev-btn" type="button">← السابق</button>
+                <button class="btn btn-primary" id="toc-btn" type="button">فهرس الرواية</button>
+                <button class="btn btn-ghost" id="next-btn" type="button">التالي →</button>
+            </div>
+
+            <article id="reader" class="reader">
+                <!-- النص يُحمّل هنا -->
+            </article>
+
+            <div class="reader-actions bottom">
+                <button class="btn btn-ghost" id="prev-btn2" type="button">← السابق</button>
+                <button class="btn btn-primary" id="toc-btn2" type="button">فهرس الرواية</button>
+                <button class="btn btn-ghost" id="next-btn2" type="button">التالي →</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="grid grid-2">
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>اترك رأيك عن هذا الفصل</h3>
+                        <span class="pill">Local</span>
+                    </div>
+
+                    <form id="reader-feedback-form" class="form">
+                        <div class="form-row">
+                            <label class="label">رأيك</label>
+                            <textarea id="rf-text" class="input textarea" rows="5"
+                                placeholder="اكتب رأيك هنا..."></textarea>
+                        </div>
+                        <div class="card-actions">
+                            <button class="btn btn-primary" type="submit">حفظ الرأي</button>
+                            <button class="btn btn-ghost" id="rf-clear" type="button">مسح آراء هذا الفصل</button>
+                        </div>
+                        <p id="rf-status" class="muted tiny"></p>
+                    </form>
+                </article>
+
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>آخر الآراء لهذا الفصل</h3>
+                        <span class="pill">List</span>
+                    </div>
+                    <div id="rf-list" class="fb-list"></div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="footer-mark">∞</span>
+            <span class="muted">© أنس أجلاب</span>
+        </div>
+    </footer>
+
+    <script src="../assets/js/theme.js"></script>
+    <script src="../assets/js/reader.js"></script>
+</body>
+
+</html>

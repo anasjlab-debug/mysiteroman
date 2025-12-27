@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أنس أجلاب ∞ — الروايات</title>
+    <link rel="stylesheet" href="assets/css/theme.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="brand-mark" aria-hidden="true">∞</div>
+            <div class="brand-text">
+                <div class="brand-name">أنس أجلاب</div>
+                <div class="brand-sub">منصّة روايات — نشر يومي / فصول كاملة</div>
+            </div>
+        </div>
+
+        <div class="topbar-actions">
+            <button id="theme-toggle" class="icon-btn" aria-label="تبديل الخلفية">☾</button>
+            <a class="icon-btn" href="pages/novels.html" title="كل الروايات">▦</a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- رواياتي -->
+        <section class="section">
+            <div class="section-head">
+                <h2 class="section-title">رواياتي</h2>
+                <p class="section-hint">اختر رواية لتفتح فهرس 50 فصلًا.</p>
+            </div>
+
+            <div id="novels-grid" class="grid grid-3">
+                <!-- تُملأ تلقائيًا من data/novels.json -->
+            </div>
+        </section>
+
+        <!-- بطاقات خدمات -->
+        <section class="section">
+            <div class="section-head">
+                <h2 class="section-title">لوحة الكاتب</h2>
+                <p class="section-hint">روابطك — دعم — نبذة — رأي القارئ.</p>
+            </div>
+
+            <div class="grid grid-2">
+
+                <!-- عني -->
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>عن الكاتب</h3>
+                        <span class="pill">About</span>
+                    </div>
+                    <p class="muted">
+                        أنا <b>أنس أجلاب</b>، أكتب روايات تتقاطع فيها الأسئلة مع العاطفة،
+                        ويظلّ المعنى يهرب مثل ظلّ… ثم يعود.
+                    </p>
+                    <div class="card-actions">
+                        <a class="btn btn-ghost" href="pages/about.html">اقرأ المزيد</a>
+                    </div>
+                </article>
+
+                <!-- ملفات وروابط -->
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>ملفاتي وروابطي</h3>
+                        <span class="pill">Links</span>
+                    </div>
+
+                    <div class="links">
+                        <a class="chip" href="#" target="_blank" rel="noreferrer">GitHub</a>
+                        <a class="chip" href="#" target="_blank" rel="noreferrer">YouTube</a>
+                        <a class="chip" href="#" target="_blank" rel="noreferrer">Telegram</a>
+                        <a class="chip" href="#" target="_blank" rel="noreferrer">SoundCloud</a>
+                        <a class="chip" href="#" target="_blank" rel="noreferrer">Drive / ملفات</a>
+                    </div>
+
+                    <p class="muted tiny">ضع روابطك لاحقًا داخل هذه الخانات. (الواجهة تعمل بدونها)</p>
+                </article>
+
+                <!-- دعم بايبال -->
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>الدعم</h3>
+                        <span class="pill">PayPal</span>
+                    </div>
+                    <p class="muted">
+                        إذا أحببت أعمالي وساعدك نصٌّ ما في ليلةٍ ما، يمكنك دعمي عبر PayPal.
+                    </p>
+                    <div class="card-actions">
+                        <a class="btn btn-primary" href="#" target="_blank" rel="noreferrer">ادعم عبر PayPal</a>
+                        <a class="btn btn-ghost" href="pages/support.html">طرق أخرى</a>
+                    </div>
+                    <p class="muted tiny">يمكنك وضع رابط PayPal الحقيقي لاحقًا.</p>
+                </article>
+
+                <!-- رأي القارئ -->
+                <article class="card card-elevated">
+                    <div class="card-head">
+                        <h3>اترك رأيك عن جزء</h3>
+                        <span class="pill">Feedback</span>
+                    </div>
+
+                    <form id="feedback-form" class="form">
+                        <div class="form-row">
+                            <label class="label">الرواية</label>
+                            <select id="fb-novel" class="input">
+                                <!-- تُملأ تلقائيًا -->
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <label class="label">رقم الفصل</label>
+                            <input id="fb-chapter" class="input" type="number" min="1" max="999" value="1" />
+                        </div>
+
+                        <div class="form-row">
+                            <label class="label">رأيك</label>
+                            <textarea id="fb-text" class="input textarea" rows="4"
+                                placeholder="اكتب رأيك هنا..."></textarea>
+                        </div>
+
+                        <div class="card-actions">
+                            <button class="btn btn-primary" type="submit">حفظ الرأي</button>
+                            <button class="btn btn-ghost" id="fb-clear" type="button">مسح الكل</button>
+                        </div>
+
+                        <p id="fb-status" class="muted tiny"></p>
+                    </form>
+
+                    <div class="divider"></div>
+
+                    <div>
+                        <h4 class="mini-title">آخر الآراء المحفوظة</h4>
+                        <div id="fb-list" class="fb-list"></div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="footer-mark">∞</span>
+            <span class="muted">© أنس أجلاب — كل النصوص محفوظة</span>
+        </div>
+    </footer>
+
+    <script src="assets/js/theme.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
+
